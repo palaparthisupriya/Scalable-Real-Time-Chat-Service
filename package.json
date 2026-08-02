@@ -1,0 +1,24 @@
+{
+  "name": "scalable-realtime-chat-service",
+  "version": "1.0.0",
+  "description": "Scalable Real-Time Chat Service with REST API, WebSockets, PostgreSQL, Redis, and BullMQ",
+  "main": "src/app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js",
+    "worker": "node src/workers/notificationWorker.js",
+    "test": "node tests/verify.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "bullmq": "^5.41.6",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "ioredis": "^5.5.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.13.1",
+    "uuid": "^11.1.0",
+    "ws": "^8.18.0"
+  }
+}
